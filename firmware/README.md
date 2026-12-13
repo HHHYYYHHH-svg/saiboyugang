@@ -5,4 +5,4 @@
 - `secrets.example.h`：Wi-Fi 配置模板；本机使用时复制为 `secrets.h`（已被 `.gitignore` 忽略，严禁提交）
 - `web_assets.h`：后续由 `web/` 打包脚本自动生成，不手动维护两份网页代码
 
-日常开发请在独立工作树 `../赛博鱼缸-fw`（分支 `feat/esp32-firmware`）中进行，验收通过后再合并回主干 `main`。
+日常开发请在独立工作树 `worktrees/fw`（分支 `feat/esp32-firmware`）中进行，验收通过后再合并回主干 `main`。

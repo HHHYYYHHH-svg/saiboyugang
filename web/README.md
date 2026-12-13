@@ -5,4 +5,4 @@
 - 240×240 伪全息鱼缸浏览器端仿真预览器（便于在硬件接通前实时验收视觉与交互）
 - 资源打包脚本（将前端源码压缩生成 `firmware/web_assets.h` 供 ESP32-S3 Flash 内嵌）
 
-日常开发请在独立工作树 `../赛博鱼缸-web`（分支 `feat/web-simulator`）中进行，验收通过后再合并回主干 `main`。
+日常开发请在独立工作树 `worktrees/web`（分支 `feat/web-simulator`）中进行，验收通过后再合并回主干 `main`。
