@@ -1,0 +1,33 @@
+# ===== 大体积参考素材（仅留本机，不进 Git 历史） =====
+*.mp4
+*.mov
+*.avi
+reference/
+dd959a2e209a80481028c2d35e2d9b5.jpg
+
+# ===== 物联网敏感配置（防 Wi-Fi 账密泄露） =====
+firmware/secrets.h
+**/secrets.h
+*.local.json
+.env
+.env.*
+
+# ===== Arduino / ESP32 编译与缓存产物 =====
+build/
+.arduino/
+*.bin
+*.elf
+*.hex
+*.map
+*.o
+*.d
+
+# ===== 系统与编辑器临时文件 =====
+.DS_Store
+Thumbs.db
+desktop.ini
+*.log
+*.tmp
+node_modules/
+__pycache__/
+*.pyc
